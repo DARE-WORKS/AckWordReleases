@@ -1,14 +1,20 @@
-# ACKword downloads
+# ACKword Downloads
 
 ACKword is a desktop editor for paginated documents with text, images, tables and references.
 
-| Platform | Installer |
+| Platform | Download |
 | --- | --- |
-| Ubuntu, 64-bit Intel or AMD | `ackword-<version>-linux-amd64.deb` |
-| Windows, 64-bit Intel or AMD | `ackword-<version>-win-x64.exe` |
+| Ubuntu, 64-bit Intel or AMD | [Latest Ubuntu release](https://github.com/DARE-WORKS/AckWordReleases/releases/latest) |
+| Windows, 64-bit Intel or AMD | [Windows installer](https://github.com/DARE-WORKS/AckWordReleases/releases/tag/v0.0.2) |
 
-Choose the installer for your platform from the [latest stable release](https://github.com/DARE-WORKS/AckWordReleases/releases/latest). Each installer comes with a SHA-256 checksum.
+## Ubuntu
 
-On Ubuntu, open the `.deb` in your package manager or run `sudo apt install ./ackword-<version>-linux-amd64.deb` with the actual filename. On Windows, run the `.exe` to install ACKword for your user account.
+Download only the `.deb` from the latest Ubuntu release and open it in Ubuntu App Center. The release notes show the matching terminal command. The package adds the signed ACKword APT repository for future updates. If you installed the original `0.0.2` package, install the current `.deb` once to enable updates through APT.
 
-The Ubuntu package installs directly without configuring an APT source. The Windows installer is unsigned.
+## Windows
+
+Download the `.exe` installer from the linked release. It installs ACKword for your account and is unsigned.
+
+For Codex integration, open ACKword, select **AI → Connect to ChatGPT Desktop**, then quit and reopen Codex Desktop.
+
+Visit the [ACKword website](https://ackword.web.app/) for documentation and product information.
