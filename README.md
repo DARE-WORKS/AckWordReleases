@@ -4,8 +4,8 @@ ACKword is a desktop editor for paginated documents with text, images, tables an
 
 | Platform | Download |
 | --- | --- |
-| Ubuntu, 64-bit Intel or AMD | [Latest Ubuntu release](https://github.com/DARE-WORKS/AckWordReleases/releases/latest) |
-| Windows, 64-bit Intel or AMD | [Windows installer](https://github.com/DARE-WORKS/AckWordReleases/releases/tag/v0.0.2) |
+| Ubuntu, 64-bit Intel or AMD | [Latest Ubuntu release](https://github.com/darelabio/AckWordReleases/releases/latest) |
+| Windows, 64-bit Intel or AMD | [Windows installer](https://github.com/darelabio/AckWordReleases/releases/latest) |
 
 ## Ubuntu
 
